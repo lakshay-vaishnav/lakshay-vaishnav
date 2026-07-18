@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center"> 
   <a href="https://github.com/lakshay-vaishnav">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=922&text=Hi%20%F0%9F%91%8B%20I'm%20Lakshay%20Vaishnav" alt="Hi 👋 I&#39;m Lakshay Vaishnav" />
   </a>
